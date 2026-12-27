@@ -62,3 +62,4 @@ Set your music folder and a backup folder in the library preferences on day one,
 Clementine Player is an independent project. Windows is a trademark of Microsoft Corporation. Other product names mentioned are the property of their respective owners and are referenced only for identification.
 
 <!-- m:d07f5f7b92 -->
+
